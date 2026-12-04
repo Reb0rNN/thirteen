@@ -1,0 +1,12 @@
+# dependencies and build output
+node_modules/
+.next/
+
+# os
+.DS_Store
+
+# env files
+.env*
+
+# vercel
+.vercel

@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>thirteen petals studio — студия озвучки</title>
+    <meta
+      name="description"
+      content="thirteen petals studio — независимая студия озвучки: аниме-дубляж, аудиодрамы и голоса, которые оживляют истории."
+    />
+    <meta name="theme-color" content="#0b0b0d" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="ru_RU" />
+    <meta property="og:title" content="thirteen petals studio — студия озвучки" />
+    <meta
+      property="og:description"
+      content="Оживляем истории голосами. Проекты, команда и контакты студии thirteen petals."
+    />
+    <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Inter:wght@400;500;600&display=swap"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+    <header class="site-header" data-header>
+      <div class="header-inner container">
+        <a class="logo" href="#hero" aria-label="thirteen petals studio — в начало страницы">
+          <svg class="icon logo-icon" aria-hidden="true" focusable="false"><use href="assets/icons/icons.svg#petal"></use></svg>
+          <span class="logo-text">
+            <span class="logo-main">thirteen petals</span>
+            <span class="logo-sub">studio</span>
+          </span>
+        </a>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-menu-toggle>
+          <span class="sr-only">Меню</span>
+          <span class="menu-toggle-line" aria-hidden="true"></span>
+          <span class="menu-toggle-line" aria-hidden="true"></span>
+          <span class="menu-toggle-line" aria-hidden="true"></span>
+        </button>
+
+        <nav class="nav" id="site-nav" aria-label="Основная навигация" data-nav>
+          <ul class="nav-list">
+            <li><a href="#about">О нас</a></li>
+            <li><a href="#projects">Проекты</a></li>
+            <li><a href="#team">Команда</a></li>
+            <li><a href="#contact">Контакты</a></li>
+            <li class="only-mobile"><a class="nav-cta" href="#contact">Связаться</a></li>
+          </ul>
+        </nav>
+
+        <a class="btn btn-ghost btn-small header-cta" href="#contact">Связаться</a>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="hero" aria-labelledby="hero-title">
+        <div class="decor" aria-hidden="true">
+          <span class="decor-circle decor-circle--lg"></span>
+          <span class="decor-circle decor-circle--sm"></span>
+          <span class="decor-star decor-star--a"></span>
+          <span class="decor-star decor-star--b"></span>
+          <svg class="decor-petal decor-petal--a" focusable="false"><use href="assets/icons/icons.svg#petal"></use></svg>
+          <svg class="decor-petal decor-petal--b" focusable="false"><use href="assets/icons/icons.svg#petal"></use></svg>
+        </div>
+
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow hero-enter" style="--delay: 0.1s">Студия озвучки</p>
+            <h1 class="hero-title hero-enter" id="hero-title" style="--delay: 0.2s">
+              <span class="hero-title-main">thirteen petals</span>
+              <span class="hero-title-sub">studio</span>
+            </h1>
+            <p class="hero-slogan hero-enter" style="--delay: 0.35s">Студия озвучки для историй, которые хочется услышать</p>
+            <p class="hero-lead hero-enter" style="--delay: 0.45s">Оживляем истории голосами.</p>
+            <div class="hero-actions hero-enter" style="--delay: 0.55s">
+              <a class="btn btn-primary" href="#projects">
+                Наши проекты
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/icons.svg#arrow"></use></svg>
+              </a>
+              <a class="btn btn-ghost" href="#contact">Связаться с нами</a>
+            </div>
+          </div>
+
+          <figure class="hero-art hero-enter" style="--delay: 0.3s">
+            <div class="hero-art-frame" data-hero-art>
+              <img
+                src="assets/images/hero.png"
+                alt="Аниме-иллюстрация: девушка с микрофоном и фигура в наушниках на тёмном фоне с лавандовыми лепестками"
+                width="800"
+                height="1000"
+                fetchpriority="high"
+              />
+            </div>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section section--alt about" id="about" aria-labelledby="about-title">
+        <span class="decor-circle decor-circle--about" aria-hidden="true"></span>
+        <div class="container">
+          <header class="section-header" data-reveal>
+            <p class="eyebrow">о студии</p>
+            <h2 class="section-title" id="about-title">Больше, чем просто озвучка</h2>
+          </header>
+
+          <div class="about-grid">
+            <div class="about-intro" data-reveal>
+              <p class="about-lead">
+                thirteen petals studio — творческая команда, которую объединяют любовь к голосу, аниме и умение передавать эмоцию без лишних слов.
+              </p>
+              <p>
+                Мы верим, что хороший голос — это не просто чтение текста, а способ прожить чужую историю вместе со слушателем. Поэтому каждый проект мы начинаем с бережной работы над текстом, а с актёрами говорим о нюансах до первой записи.
+              </p>
+            </div>
+
+            <div class="about-aside">
+              <article class="about-block" data-reveal style="--delay: 0.1s">
+                <h3>Наша история</h3>
+                <p>
+                  Студия начиналась с озвучки любимых сцен для друзей. Со временем эти эксперименты переросли в полноценные работы: аудиодрамы, дубляж аниме-короткометражек и озвучку для независимых авторов.
+                </p>
+              </article>
+
+              <article class="about-block" data-reveal style="--delay: 0.2s">
+                <h3>Направления</h3>
+                <ul class="about-list">
+                  <li>Дубляж и озвучка анимации</li>
+                  <li>Аудиодрамы и drama CD</li>
+                  <li>Озвучка игр, подкастов и трейлеров</li>
+                  <li>Звукорежиссура и сведение</li>
+                </ul>
+              </article>
+
+              <article class="about-block" data-reveal style="--delay: 0.3s">
+                <h3>Ценности</h3>
+                <ul class="about-list">
+                  <li><strong>Бережность к тексту.</strong> Сначала понять, потом озвучить.</li>
+                  <li><strong>Эмоция важнее эффекта.</strong> Тишина тоже звучит.</li>
+                  <li><strong>Команда важнее эго.</strong> Каждый голос слышен, но не громче целого.</li>
+                </ul>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section projects" id="projects" aria-labelledby="projects-title">
+        <div class="container">
+          <header class="section-header" data-reveal>
+            <p class="eyebrow">проекты</p>
+            <h2 class="section-title" id="projects-title">Истории, которым мы подарили голос</h2>
+          </header>
+
+          <div class="projects-grid">
+            <article class="project-card" data-reveal>
+              <figure class="project-media">
+                <img
+                  src="assets/images/project-night.png"
+                  alt="Обложка проекта «Ночь без звёзд»: фигура на крыше под луной"
+                  width="800"
+                  height="1000"
+                  loading="lazy"
+                />
+              </figure>
+              <div class="project-body">
+                <p class="project-meta">
+                  <span>Драма · фэнтези</span>
+                  <span>2025 · Выпущено</span>
+                </p>
+                <h3 class="project-title">Ночь без звёзд</h3>
+                <p class="project-desc">Аудиодрама о ночном дозорном, который записывает голоса тех, кого город давно перестал слышать.</p>
+                <div class="project-extra" id="project-extra-night">
+                  <div class="project-extra-inner">
+                    <p><strong>Роли:</strong> 6 актёров · <strong>Формат:</strong> 8 эпизодов по 20 минут</p>
+                  </div>
+                </div>
+                <button class="project-toggle" type="button" aria-expanded="false" aria-controls="project-extra-night" data-project-toggle>
+                  Подробнее
+                  <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/icons.svg#arrow"></use></svg>
+                </button>
+              </div>
+            </article>
+
+            <article class="project-card" data-reveal style="--delay: 0.15s">
+              <figure class="project-media">
+                <img
+                  src="assets/images/project-garden.png"
+                  alt="Обложка проекта «Осенний сад»: двое героев под деревом в осеннем саду"
+                  width="800"
+                  height="1000"
+                  loading="lazy"
+                />
+              </figure>
+              <div class="project-body">
+                <p class="project-meta">
+                  <span>Слайс-оф-лайф</span>
+                  <span>2026 · В работе</span>
+                </p>
+                <h3 class="project-title">Осенний сад</h3>
+                <p class="project-desc">Тихая история о двух подругах, которые каждую осень встречаются в одном и том же саду и заново учатся говорить друг с другом.</p>
+                <div class="project-extra" id="project-extra-garden">
+                  <div class="project-extra-inner">
+                    <p><strong>Роли:</strong> 4 актёра · <strong>Формат:</strong> анимированная короткометражка</p>
+                  </div>
+                </div>
+                <button class="project-toggle" type="button" aria-expanded="false" aria-controls="project-extra-garden" data-project-toggle>
+                  Подробнее
+                  <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/icons.svg#arrow"></use></svg>
+                </button>
+              </div>
+            </article>
+
+            <article class="project-card" data-reveal>
+              <figure class="project-media">
+                <img
+                  src="assets/images/project-codex.png"
+                  alt="Обложка проекта «Лунный кодекс»: силуэт девушки-андроида в длинном коридоре"
+                  width="800"
+                  height="1000"
+                  loading="lazy"
+                />
+              </figure>
+              <div class="project-body">
+                <p class="project-meta">
+                  <span>Sci-fi · аудиодрама</span>
+                  <span>2026 · Скоро</span>
+                </p>
+                <h3 class="project-title">Лунный кодекс</h3>
+                <p class="project-desc">Космическая аудиосага о корабельном ИИ, который начинает сомневаться в собственных инструкциях.</p>
+                <div class="project-extra" id="project-extra-codex">
+                  <div class="project-extra-inner">
+                    <p><strong>Роли:</strong> 5 актёров · <strong>Формат:</strong> сезон из 12 эпизодов</p>
+                  </div>
+                </div>
+                <button class="project-toggle" type="button" aria-expanded="false" aria-controls="project-extra-codex" data-project-toggle>
+                  Подробнее
+                  <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/icons.svg#arrow"></use></svg>
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt team" id="team" aria-labelledby="team-title">
+        <div class="container">
+          <header class="section-header" data-reveal>
+            <p class="eyebrow">команда</p>
+            <h2 class="section-title" id="team-title">Голоса thirteen petals</h2>
+          </header>
+
+          <div class="team-grid">
+            <article class="team-card" data-reveal>
+              <img
+                class="team-avatar"
+                src="assets/images/team-01.png"
+                alt="Портрет Ивы, актрисы озвучки"
+                width="600"
+                height="600"
+                loading="lazy"
+              />
+              <div class="team-body">
+                <p class="team-role">Актриса озвучки</p>
+                <h3 class="team-name">Ива</h3>
+                <p class="team-desc">Работает с лирическими и драматичными ролями. Любит тихие сцены, где важна каждая пауза.</p>
+                <div class="audio-player" data-audio-player>
+                  <audio src="assets/audio/iva-fragment.mp3" preload="metadata" data-audio></audio>
+                  <button class="audio-toggle" type="button" disabled aria-label="Воспроизвести фрагмент" data-audio-toggle>
+                    <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/icons.svg#play"></use></svg>
+                  </button>
+                  <input class="audio-seek" type="range" min="0" max="100" step="0.1" value="0" aria-label="Перемотка фрагмента" disabled data-audio-seek />
+                  <span class="audio-time" data-audio-time>0:00</span>
+                  <p class="audio-status" aria-live="polite" data-audio-status>Фрагмент загружается…</p>
+                </div>
+                <ul class="social-links">
+                  <li>
+                    <a class="social-link" href="" target="_blank" rel="noopener noreferrer" aria-label="Telegram Ивы (откроется в новой вкладке)">
+                      <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/icons.svg#telegram"></use></svg>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="social-link" href="" target="_blank" rel="noopener noreferrer" aria-label="YouTube Ивы (откроется в новой вкладке)">
+                      <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/icons.svg#youtube"></use></svg>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="team-card" data-reveal style="--delay: 0.1s">
+              <img
+                class="team-avatar"
+                src="assets/images/team-02.png"
+                alt="Портрет Кейна, режиссёра"
+                width="600"
+                height="600"
+                loading="lazy"
+              />
+              <div class="team-body">
+                <p class="team-role">Режиссёр</p>
+                <h3 class="team-name">Кейн</h3>
+                <p class="team-desc">Выстраивает ритм записи и помогает актёрам найти интонацию, которая живёт внутри кадра.</p>
+                <div class="audio-player" data-audio-player>
+                  <audio src="assets/audio/kane-fragment.mp3" preload="metadata" data-audio></audio>
+                  <button class="audio-toggle" type="button" disabled aria-label="Воспроизвести фрагмент" data-audio-toggle>
+                    <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/icons.svg#play"></use></svg>
+                  </button>
+                  <input class="audio-seek" type="range" min="0" max="100" step="0.1" value="0" aria-label="Перемотка фрагмента" disabled data-audio-seek />
+                  <span class="audio-time" data-audio-time>0:00</span>
+                  <p class="audio-status" aria-live="polite" data-audio-status>Фрагмент загружается…</p>
+                </div>
+                <ul class="social-links">
+                  <li>
+                    <a class="social-link" href="" target="_blank" rel="noopener noreferrer" aria-label="Telegram Кейна (откроется в новой вкладке)">
+                      <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/icons.svg#telegram"></use></svg>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="social-link" href="" target="_blank" rel="noopener noreferrer" aria-label="VK Кейна (откроется в новой вкладке)">
+                      <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/icons.svg#vk"></use></svg>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="team-card" data-reveal style="--delay: 0.2s">
+              <img
+                class="team-avatar"
+                src="assets/images/team-03.png"
+                alt="Портрет Сэми, звукорежиссёра"
+                width="600"
+                height="600"
+                loading="lazy"
+              />
+              <div class="team-body">
+                <p class="team-role">Звукорежиссёр</p>
+                <h3 class="team-name">Сэми</h3>
+                <p class="team-desc">Отвечает за чистый звук, сведение и атмосферу: шорох листвы, дыхание и тишина стоят на своих местах.</p>
+                <div class="audio-player" data-audio-player>
+                  <audio src="assets/audio/sami-fragment.mp3" preload="metadata" data-audio></audio>
+                  <button class="audio-toggle" type="button" disabled aria-label="Воспроизвести фрагмент" data-audio-toggle>
+                    <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/icons.svg#play"></use></svg>
+                  </button>
+                  <input class="audio-seek" type="range" min="0" max="100" step="0.1" value="0" aria-label="Перемотка фрагмента" disabled data-audio-seek />
+                  <span class="audio-time" data-audio-time>0:00</span>
+                  <p class="audio-status" aria-live="polite" data-audio-status>Фрагмент загружается…</p>
+                </div>
+                <ul class="social-links">
+                  <li>
+                    <a class="social-link" href="" target="_blank" rel="noopener noreferrer" aria-label="Telegram Сэми (откроется в новой вкладке)">
+                      <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/icons.svg#telegram"></use></svg>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="social-link" href="" target="_blank" rel="noopener noreferrer" aria-label="YouTube Сэми (откроется в новой вкладке)">
+                      <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/icons.svg#youtube"></use></svg>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section social" id="social" aria-labelledby="social-title">
+        <div class="container">
+          <header class="section-header" data-reveal>
+            <p class="eyebrow">мы в соцсетях</p>
+            <h2 class="section-title" id="social-title">Оставайся на связи</h2>
+          </header>
+
+          <ul class="social-grid">
+            <li data-reveal>
+              <a class="social-card" href="" target="_blank" rel="noopener noreferrer">
+                <svg class="icon icon-lg" aria-hidden="true" focusable="false"><use href="assets/icons/icons.svg#telegram"></use></svg>
+                <span class="social-name">Telegram</span>
+                <span class="social-desc">Анонсы проектов, закулисье записи и первые прослушивания.</span>
+                <span class="social-more">
+                  Перейти
+                  <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/icons.svg#arrow"></use></svg>
+                  <span class="sr-only">(откроется в новой вкладке)</span>
+                </span>
+              </a>
+            </li>
+            <li data-reveal style="--delay: 0.1s">
+              <a class="social-card" href="" target="_blank" rel="noopener noreferrer">
+                <svg class="icon icon-lg" aria-hidden="true" focusable="false"><use href="assets/icons/icons.svg#vk"></use></svg>
+                <span class="social-name">VK</span>
+                <span class="social-desc">Кадры со студии, новости о наборе голосов и фотоотчёты с записей.</span>
+                <span class="social-more">
+                  Перейти
+                  <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/icons.svg#arrow"></use></svg>
+                  <span class="sr-only">(откроется в новой вкладке)</span>
+                </span>
+              </a>
+            </li>
+            <li data-reveal style="--delay: 0.2s">
+              <a class="social-card" href="" target="_blank" rel="noopener noreferrer">
+                <svg class="icon icon-lg" aria-hidden="true" focusable="false"><use href="assets/icons/icons.svg#youtube"></use></svg>
+                <span class="social-name">YouTube</span>
+                <span class="social-desc">Полные аудиодрамы, showreel студии и разборы ролей.</span>
+                <span class="social-more">
+                  Перейти
+                  <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/icons.svg#arrow"></use></svg>
+                  <span class="sr-only">(откроется в новой вкладке)</span>
+                </span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section section--alt contact" id="contact" aria-labelledby="contact-title">
+        <div class="container contact-grid">
+          <div class="contact-intro" data-reveal>
+            <p class="eyebrow">контакты</p>
+            <h2 class="section-title" id="contact-title">Есть идея? Давай озвучим её вместе</h2>
+            <p>
+              Ищем новые голоса, сценаристов и звукорежиссёров, а также открыты к предложениям по озвучке ваших проектов.
+            </p>
+            <ul class="contact-links">
+              <li>
+                <a href="mailto:hello@thirteenpetals.studio">
+                  <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/icons.svg#mail"></use></svg>
+                  hello@thirteenpetals.studio
+                </a>
+              </li>
+              <li>
+                <a href="" target="_blank" rel="noopener noreferrer">
+                  <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/icons.svg#telegram"></use></svg>
+                  Telegram: @thirteenpetals
+                  <span class="sr-only">(откроется в новой вкладке)</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <form class="contact-form" data-reveal style="--delay: 0.15s" data-contact-form data-endpoint="">
+            <div class="field">
+              <label for="contact-name">Имя</label>
+              <input id="contact-name" name="name" type="text" autocomplete="name" maxlength="80" required />
+            </div>
+            <div class="field">
+              <label for="contact-reply">Контакт для ответа</label>
+              <input id="contact-reply" name="reply" type="text" maxlength="120" placeholder="Email или Telegram" required />
+            </div>
+            <div class="field">
+              <label for="contact-message">Сообщение</label>
+              <textarea id="contact-message" name="message" rows="6" maxlength="2000" required></textarea>
+            </div>
+            <button class="btn btn-primary form-submit" type="submit" data-submit>Отправить сообщение</button>
+            <p class="form-status" role="status" aria-live="polite" data-form-status></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a class="logo" href="#hero" aria-label="thirteen petals studio — в начало страницы">
+            <svg class="icon logo-icon" aria-hidden="true" focusable="false"><use href="assets/icons/icons.svg#petal"></use></svg>
+            <span class="logo-text">
+              <span class="logo-main">thirteen petals</span>
+              <span class="logo-sub">studio</span>
+            </span>
+          </a>
+          <p class="footer-slogan">Оживляем истории голосами.</p>
+        </div>
+
+        <nav aria-label="Навигация в подвале">
+          <ul class="footer-nav">
+            <li><a href="#about">О нас</a></li>
+            <li><a href="#projects">Проекты</a></li>
+            <li><a href="#team">Команда</a></li>
+            <li><a href="#contact">Контакты</a></li>
+          </ul>
+        </nav>
+
+        <ul class="social-links">
+          <li>
+            <a class="social-link" href="" target="_blank" rel="noopener noreferrer" aria-label="Telegram студии (откроется в новой вкладке)">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/icons.svg#telegram"></use></svg>
+            </a>
+          </li>
+          <li>
+            <a class="social-link" href="" target="_blank" rel="noopener noreferrer" aria-label="VK студии (откроется в новой вкладке)">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/icons.svg#vk"></use></svg>
+            </a>
+          </li>
+          <li>
+            <a class="social-link" href="" target="_blank" rel="noopener noreferrer" aria-label="YouTube студии (откроется в новой вкладке)">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/icons.svg#youtube"></use></svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="container footer-bottom">
+        <p>© <span data-year>2026</span> thirteen petals studio. Все права защищены.</p>
+        <svg class="icon footer-petal" aria-hidden="true" focusable="false"><use href="assets/icons/icons.svg#petal"></use></svg>
+      </div>
+    </footer>
+  </body>
+</html>
