@@ -1,14 +1,22 @@
-# dependencies and build output
+# Dependencies and generated output
 node_modules/
 .next/
+dist/
+build/
+coverage/
+.vercel/
 
-# os
-.DS_Store
-
-# env files
+# Local secrets
 .env*
+!.env.example
 
-# vercel
-.vercel
+# Temporary files and logs
+*.log
+*.tmp
+*.swp
+*~
 
-.vercel
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
