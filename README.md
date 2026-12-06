@@ -1,60 +1,125 @@
 # thirteen petals studio
 
-Одностраничный статический сайт студии озвучки. Проект использует HTML, CSS и Vanilla JavaScript; сборка и установка зависимостей не требуются.
+> Every voice tells a story.
 
-## Структура
+**thirteen petals studio** — творческая студия озвучки, объединяющая людей, увлечённых аниме, голосом и передачей эмоций.
+
+Сайт представляет студию, знакомит с её участниками, демонстрирует реализованные проекты и предоставляет удобные способы связи.
+
+## About
+
+Проект создан для формирования цифрового пространства студии и её визуальной идентичности.
+
+В основе дизайна — сочетание тёмной графитовой эстетики, холодных серых оттенков и приглушённых лавандовых акцентов.
+
+## Features
+
+- **Hero Section** — презентация студии и её концепции.
+- **About** — информация о студии.
+- **Projects** — каталог проектов с обложками, описаниями и информацией об аниме.
+- **Team** — карточки участников с ролями, описаниями и контактами.
+- **Social Media** — ссылки на социальные сети.
+- **Contacts** — способы связи и сотрудничества.
+- **Responsive Design** — адаптация под мобильные устройства, планшеты и компьютеры.
+- **Animations** — плавные переходы и интерактивные элементы.
+
+## Tech Stack
+
+- HTML5
+- CSS3
+- JavaScript (Vanilla JS)
+- Git & GitHub
+- Vercel
+
+## Design
+
+**Visual direction:** Dark Anime Editorial.
+
+Основные особенности:
+
+- Тёмный графитовый фон.
+- Приглушённые лавандовые акценты.
+- Холодная светлая типографика.
+- Минималистичные декоративные элементы.
+- Плавные анимации.
+- Аниме-эстетика.
+
+## Project Structure
 
 ```text
-.
-├── index.html
+thirteen-petals-studio/
+│
 ├── assets/
-│   ├── css/style.css
-│   ├── js/script.js
+│   ├── css/
+│   │   └── style.css
+│   │
 │   ├── icons/
-│   └── images/
-├── .nojekyll
+│   │   ├── favicon.svg
+│   │   └── icons.svg
+│   │
+│   ├── images/
+│   │   ├── Admin.webp
+│   │   ├── Co-owner.webp
+│   │   ├── hero.png
+│   │   ├── Owner.webp
+│   │   ├── poster_1.webp
+│   │   ├── poster_2.webp
+│   │   ├── poster_3.webp
+│   │   ├── team-01.png
+│   │   ├── team-02.png
+│   │   └── team-03.png
+│   │
+│   └── js/
+│       └── script.js
+│
 ├── .gitignore
-├── vercel.json
-└── README.md
+├── index.html
+├── README.md
+└── vercel.json
 ```
 
-Все пути к локальным ресурсам относительные. Это позволяет открывать сайт и в корне домена, и по адресу GitHub Pages вида `https://<user>.github.io/<repository>/`.
+## Getting Started
 
-## Локальный просмотр
-
-Откройте `index.html` в браузере или запустите в корне проекта простой сервер:
+### 1. Clone repository
 
 ```bash
-python -m http.server 8000
+git clone REPOSITORY_URL
 ```
 
-Затем откройте `http://localhost:8000`. Сборка не требуется.
+### 2. Open project
 
-## Публикация на GitHub Pages
+```bash
+cd thirteen-petals-studio
+```
 
-1. Отправьте файлы проекта в репозиторий.
-2. Откройте **Settings → Pages**.
-3. В **Build and deployment** выберите **Deploy from a branch**.
-4. Укажите нужную ветку (например, `main`) и папку `/(root)`.
+### 3. Run locally
 
-Файл `index.html` находится в корне репозитория. Пути к CSS, JavaScript и изображениям не начинаются с `/`, поэтому учитывают имя репозитория в URL сайта.
+Открой `index.html` в браузере или используй расширение Live Server в VS Code.
 
-## Публикация на Vercel
+## Deployment
 
-Импортируйте репозиторий в Vercel и задайте:
+Проект подготовлен для размещения на **Vercel**.
 
-- **Root Directory:** `./`
-- **Framework Preset:** `Other`
-- **Build Command:** пусто
-- **Install Command:** пусто
-- **Output Directory:** `.`
+Для публикации:
 
-Эти настройки задают публикацию файлов из корня без шага сборки. Файл `vercel.json` фиксирует корневую выходную директорию. Сайт одностраничный и использует якоря для навигации по разделам, поэтому дополнительные rewrites для маршрутов не нужны; `/` обслуживается через `index.html`.
+1. Подключи GitHub-репозиторий к Vercel.
+2. Выбери Framework Preset: `Other`.
+3. Укажи Output Directory: `.` если `index.html` находится в корне.
+4. Выполни Deploy.
 
-## Аудиофрагменты
+После подключения GitHub изменения могут автоматически публиковаться при каждом push.
 
-HTML ссылается на `assets/audio/iva-fragment.mp3`, `assets/audio/kane-fragment.mp3` и `assets/audio/sami-fragment.mp3`, но этих файлов сейчас нет в проекте. Чтобы включить аудиоплееры и убрать 404 для этих запросов, добавьте соответствующие MP3 в указанную папку.
+## Repository
 
-## Контактная форма
+- GitHub — исходный код проекта.
+- Vercel — хостинг сайта.
 
-У формы пустой `data-endpoint`, поэтому отправка сообщений не подключена. До настройки адреса сервиса обработки форма показывает пользователю сообщение о недоступности.
+## Project Status
+
+In Development.
+
+---
+
+**thirteen petals studio**
+
+_Every voice tells a story._
